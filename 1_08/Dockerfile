@@ -1,2 +1,2 @@
-FROM devopsdockeruh/simple-web-service:alpine
+FROM devopsdockeruh/simple-web-service:ubuntu
 CMD ["server"]
