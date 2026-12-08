@@ -1,1 +1,8 @@
-# use here COPY 1_13 .
+FROM golang:latest
+WORKDIR /react-app-api
+COPY 1_13 .
+ENV REQUEST_ORIGIN=http://localhost:5001
+RUN go build .
+ENV PORT=8080
+EXPOSE 8080
+CMD ["./server"]

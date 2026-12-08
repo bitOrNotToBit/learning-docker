@@ -1,0 +1,4 @@
+docker build -t react-app:frontend -f Dockerfile.frontend ..
+docker build -t react-app:backend -f Dockerfile.backend ..
+docker run -d -it -p 8080:8080 react-app:backend
+docker run -d -it -p 5001:5001 react-app:frontend
