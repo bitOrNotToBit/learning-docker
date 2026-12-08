@@ -1,0 +1,2 @@
+docker build -t java-button .
+docker run -it -p 8080:8080 java-button
