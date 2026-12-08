@@ -7,9 +7,9 @@ WORKDIR /usr/local/bin/react-app
 COPY package* ./
 RUN npm install
 COPY . .
+ENV REACT_APP_BACKEND_URL=http://localhost:8080
 RUN npm run build
 RUN npm install -g serve
-ENV REQUEST_ORIGIN=http://localhost:8080
 EXPOSE 5001
 CMD ["serve", "-s", "-l", "5001", "build"]
 
