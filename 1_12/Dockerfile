@@ -9,6 +9,7 @@ RUN npm install
 COPY . .
 RUN npm run build
 RUN npm install -g serve
+ENV REQUEST_ORIGIN=http://localhost:8080
 EXPOSE 5001
 CMD ["serve", "-s", "-l", "5001", "build"]
 
