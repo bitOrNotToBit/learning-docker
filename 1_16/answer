@@ -1,0 +1,5 @@
+1. Created vercel account. 
+2. Created a Dockerfile.vercel for the simple-node-server application 
+3. Linked the github repository to the vercel after selected new project. 
+4. Project deployed. 
+5. Server is accessible at the link https://simple-node-server-rose.vercel.app/
